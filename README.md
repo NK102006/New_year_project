@@ -18,23 +18,6 @@ Everything is in a single file, `index.html`. There is no build step, no server-
 
 Design: frosted-glass (glassmorphic) panels on a night-sky background with northern lights, rotating snowflake crystals, golden glowing lights, gold glitter and falling snow. Every screen fits on one phone screen without scrolling.
 
-## Running it
-
-**On a computer:** double-click `index.html` to open it in a browser.
-
-**On a phone (same Wi-Fi as the computer):**
-
-1. In a terminal in this folder, run:
-   ```
-   python -m http.server 8080 --bind 0.0.0.0
-   ```
-2. Find the computer's local IP address (`ipconfig` on Windows, the "IPv4 Address" under Wi-Fi).
-3. On the phone, open `http://<that-ip>:8080/`.
-
-If the phone can't connect, allow Python through Windows Firewall for private networks.
-
-**Publishing:** upload `index.html` to any static host (Netlify, Vercel, GitHub Pages, your own web server). Use HTTPS so the Share button works on phones.
-
 ## Customising
 
 All editable content is at the top of the `<script>` block in `index.html`, under `EDIT CONTENT HERE`:
